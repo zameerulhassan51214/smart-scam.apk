@@ -1,0 +1,6 @@
+{
+  "name": "Smart Scan",
+  "description": "Offline document scanner with ML Kit scanning, image filters, page editing, and PDF/JPEG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
