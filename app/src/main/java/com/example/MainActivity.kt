@@ -26,7 +26,9 @@ import com.example.ui.home.HomeScreen
 import com.example.ui.home.HomeViewModel
 import com.example.ui.navigation.DocumentRoute
 import com.example.ui.navigation.HomeRoute
+import com.example.ui.navigation.PrivacyPolicyRoute
 import com.example.ui.navigation.SettingsRoute
+import com.example.ui.settings.PrivacyPolicyScreen
 import com.example.ui.settings.SettingsScreen
 import com.example.ui.settings.SettingsViewModel
 import com.example.ui.theme.SmartScanTheme
@@ -134,6 +136,17 @@ private fun SmartScanNavHost(
                 billingState = billingState,
                 onPurchasePro = appContainer.billingManager::launchPurchaseFlow,
                 onRestorePro = appContainer.billingManager::restorePurchases,
+                onOpenPrivacyPolicy = {
+                    navController.navigate(PrivacyPolicyRoute)
+                },
+                onNavigateBack = {
+                    navController.popBackStack()
+                }
+            )
+        }
+
+        composable<PrivacyPolicyRoute> {
+            PrivacyPolicyScreen(
                 onNavigateBack = {
                     navController.popBackStack()
                 }

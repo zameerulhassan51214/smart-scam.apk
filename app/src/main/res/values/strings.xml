@@ -77,4 +77,5 @@
     <string name="storage_used_label">Local storage used</string>
     <string name="clear_cache_button">Clear export cache</string>
     <string name="cache_cleared_message">Export cache cleared</string>
+    <string name="privacy_policy_title">Privacy policy</string>
 </resources>

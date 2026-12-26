@@ -69,6 +69,7 @@ fun ProUpgradeSheet(
     billingState: BillingUiState,
     onPurchaseClick: (Activity) -> Unit,
     onRestoreClick: () -> Unit,
+    onOpenPrivacyPolicy: (() -> Unit)? = null,
     onDismiss: () -> Unit
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
@@ -351,6 +352,17 @@ fun ProUpgradeSheet(
                                 text = "Restore purchase",
                                 style = MaterialTheme.typography.labelLarge
                             )
+                        }
+                        if (onOpenPrivacyPolicy != null) {
+                            TextButton(
+                                onClick = onOpenPrivacyPolicy,
+                                modifier = Modifier.testTag("paywall_privacy_button")
+                            ) {
+                                Text(
+                                    text = stringResource(R.string.privacy_policy_title),
+                                    style = MaterialTheme.typography.labelLarge
+                                )
+                            }
                         }
                     }
 

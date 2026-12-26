@@ -10,3 +10,6 @@ data class DocumentRoute(val documentId: Long)
 
 @Serializable
 data object SettingsRoute
+
+@Serializable
+data object PrivacyPolicyRoute
